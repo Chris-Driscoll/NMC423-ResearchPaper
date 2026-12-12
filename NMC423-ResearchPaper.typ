@@ -7,7 +7,8 @@
   title: "The Nature of the Sixteenth Dynasty",
   author: "Chris Driscoll",
   course: "NMC423H1",
-  instructor: "Oren Siegel",
+  instructor: "
+  Professor: Oren Siegel",
   date: "December 15, 2026",
   doc,
 )
@@ -40,7 +41,7 @@ This paper will argue that the evidence generally supports Ryholt's assertions t
   - Was there a seamless intra-family transition from the 16#th to the 17#th Dynasty?
   - Do the 16#th and 17#th Dynasties represent different families and a traditional dynastic break?
 
-*The pre-Ryholt consensus view.* Von Beckerath(1964)@Beckerath1964 saw the 16#th Dynasty as vassals of the Hyksos who ruled in the North at their behest. He was ambivalent as to whether they were of Palestinian or Egyptian origin, but their end was tied to the fall of the Hyksos, themselves, at the hands of the 17#th Dynasty. He saw all Theban rulers as members of the 17#th Dynasty. It should be noted that some scholars, notably Winlock@Muller2018[p.~201] did place the 16#th Dynasty in Thebes, although they still saw them as Hyksos vassals.
+*The pre-Ryholt consensus view.* Von Beckerath(1964)@Beckerath1964 saw the 16#th Dynasty as vassals of the Hyksos who ruled in the North at their behest. He was ambivalent as to whether they were of Palestinian or Egyptian origin, but their end was tied to the fall of the Hyksos, themselves, at the hands of the 17#th Dynasty. He saw all Theban rulers as members of the 17#th Dynasty. It should be noted that some scholars, notably Winlock@Muller2018[p.~201] did place the 16#th Dynasty in Thebes.
 
 *Object biography model discussion.* Before considering how the above consensus view  has been modified over the past three decades, it is appropriate to consider why an object biography model is appropriate for this topic, and to examine some of the most important artifacts/artifact categories from this perspective.
 
@@ -60,7 +61,23 @@ How does the biography of the Turin King List illuminate it? Ryholt believes tha
 
 When we consider its later history, the most obvious fact is its extraoridarily poor condition. Until Ryholt's work, it had received much less attention than you would expect for such a unique document@Ryholt2005[p.~137]. Even now, only about 1/3 of it remains, and there are major questions that it cannot address. Finally, we do not know its actual provenance, which could have provided much context. In short, its ancient and modern history have a significant impact on what information we can glean from it, and where we need to be cautious.
 
-The biography of the Abydos King List provides a useful contrast.
+The object biography of the Abydos King List provides a useful contrast.
+
+0000000000000000000000000000000000000000000000
+
+The almost total lack of SIP tombs in Upper Egypt is one of the great contributors to the obscurity of the era. Tombs are particularly important in Egyptian archaeology because their immobility provides context for other artifacts, texts and remains found in them. For the SIP we only have a 8 grave cemetery in Abydosm most of which has not yet been excavated and published. However, combining an object biography approach and what has been found there does provide a surprising amount of information. We will look at three aspects of the cemetery: the cemetery, itself, the tomb of Seneb-Kay, and the mummy of Seneb-Kay.
+
+The cemetery is close to the tomb of Senwosret III at Abydos. It contains 8 royal graves, one of which has been extensively studied by Josef Wegner and which contains the mummy of Seneb-Kay@Wegner2015[p.~68]. It will become apparent that this cemetery adds significant support for Ryholt's "Abydos Dynasty", for now it is probably best to refer to it as a 16#th Dynasty royal cemetery.
+
+One of the most striking aspects of the cemetery is the extent to which materials from the 13#th Dynasty cemetery were reused. Wegner notes that major components of Seneb-Kay's tomb can be traced directly to 13#th Dynasty mortuary chapels @Wegner2015[p.~71]. Wegner notes that the level of despoliation is so extensive that it must have been "state-sponsored". He concludes that while this might have been politically motivated, it "more fundamentally reflect(s) a declining economic situation and curtailed access to raw materials" @Wegner2015[p.~71].
+
+Wegner goes into some detail concerning how the decoration and iconography of Seneb-Kay's tomb is very consistent with other sites associated with the 16#th Dynasty at El-Kab and Hierakonpolis@Wegner2015[p.~71]. He also notes that his name is clearly visible in the tomb, and that there is a correspondence between his name and a group of names that do not correspond to known 16#th Dynasty kings, but which appear following them as a group in the TKL. This is very significant, as it provides direct, if not conclusive, evidence that a king who was not part of the 16#th Dynasty was buried at Abydos at the time of Ryholt's "Abydos Dynasty".
+
+Finally, a detailed examination of the mummy of Seneb-Kay with an eye to building a chronology of his life is instructive, and shows how an object biography approach is useful. The most important findings from the mummy are 1) the anatomical evidence that he had spent a huge amount of time riding horses since he was a child, and 2) the evidence from his wounds that he was initially attacked from below, with injuries to his knees, ankles and lower back and hands, followed by devastating blows to his cranium, which probably killed him@Wegner2015[pp.~74-75]. These findings are very significant, as they directly address the controversies concerning when horseback riding entered Egypt and demonstrate that it was well established during the early Hyksos period in Upper Egypt. Additionally, Wegner notes that Seneb-Kay is the earliest king for which we have clear evidence that he died in battle, predating Seqenenre by many decades, and for whom we can establish a vivid picture of his final minutes@Wegner2015[p.~76].
+
+Thus, not only does this cemetery illuminate the early part of the 16#th/Abydos Dynasties, but it demonstrates the value of tracing out the lifecycle of artifacts as a model for understanding their meaning and importance.
+
+
 
 
 // Chicago Style Bibliography / References
