@@ -32,7 +32,6 @@ The questions that we will consider fall into three broad categories, and have g
   - Was it native to Thebes?
   - Was it a Palestinian or an Egyptian dynasty?
 + The nature of the 16#th Dynasty
-  - Did it actually exist as a separate dynasty?
   - Was it an independent dynasty or a vassal of the Hyksos?
   - Was there a separate "Abydos Dynasty"?
   - Did the 16#th Dynasty reign in the Delta or in Thebes?
@@ -40,7 +39,7 @@ The questions that we will consider fall into three broad categories, and have g
   - Did the Hyksos briefly capture Thebes, ending the 16#th Dynasty and leading to the 17#th?
   - If the 16#th Dynasty was Northern, did they exist until the fall of their patrons, the Hyksos?
   - Was there a seamless intra-family transition from the 16#th to the 17#th Dynasty?
-  - Do the 16#th and 17#th Dynasties represent different families and a traditional dynastic break?
+  - Do the 16#th and 17#th Dynasties represent different families and a traditional dynastic break, or should we regard them as a single dynasty?
 
 The key elements of Von Beckerath's(1964)@Beckerath1964 view were as follows. He believed that the 16#th Dynasty kings were vassals of the Hyksos who ruled in the North at their behest. He was ambivalent as to whether they were of Palestinian or Egyptian origin, but their end was tied to the fall of the Hyksos, themselves, at the hands of the 17#th Dynasty. He saw all Theban rulers as members of the 17#th Dynasty. It should be noted that some scholars, notably Winlock@Muller2018[p.~201] did place the 16#th Dynasty in Thebes. Von Beckerath's is the view that Ryhold will argue against.
 
@@ -99,9 +98,10 @@ Before outlining his positions, Ryholt makes some general comments on the eviden
 
 
 === Topic II - The Nature of the 16#th Dynasty and a Possible Abydos Dynasty
-*Ryholt's position:@Ryholt1997[pp.~5, 159, 162, 306]* Ryholt rejects the earlier view that the 16#th Dynasty was Asiatic and/or that it consisted of vassals of the 15#th Dynasty. He viewed it as a fully Egyptian dynasty that was indigenous to the Theban area and which was strongly independent of Avaris until its destruction in 1582BC@Ryholt1997[p.~189]. He saw it as geographically constrained between Edfu and Hu@Ryholt1997[p.~159]. He sees them as economically challenged, boxed in, and with limited trading opportunities.
+*Ryholt's position:@Ryholt1997[pp.~5, 159, 162, 306]* Ryholt rejects the earlier view that the 16#th Dynasty was Asiatic and/or that it consisted of vassals of the 15#th Dynasty. He viewed it as a fully Egyptian dynasty that was indigenous to the Theban area and which was strongly independent of Avaris until its destruction in 1582 BC@Ryholt1997[p.~189]. He saw it as geographically constrained between Edfu and Hu@Ryholt1997[p.~159]. He saw them as economically challenged, boxed in, and with limited trading opportunities.
 
 One of Ryholt's most contentious assertions is that an independent dynasty was established out of the same conditions and at the same time as that of the 16#th. It existed for a brief 20 years and was defeated by the 15#th Dynasty on their way South to Thebes.
+
 *Ryholt's evidence:* As noted above, Ryholt did not find any evidence that the 16#th Dynasty was Asiatic or that it was a vassal state, once the Africanus' interpretation of Manetho was discarded@Ryholt1997[p.~151]. Similarly, it was noted above that there are many attestations to its existence in the area around Thebes. He notes that high officials had sycamore rather than cedar coffins, which he interprets as a sign that access to Lebanon may have been blocked by the 15#th Dynasty@Ryholt1997[p.162]. He does argue that the presence of a few seals in Nubia and Lisht may indicate that they had permanent officials stationed there@Ryholt1997[p.~162], although I am not convinced by this, as we are looking at a total of 2 in Lisht and 3 in Nubia. Finally, he cites the Stele of Neferhotep III, which calls him: "He who nourishes his city(Thebes), saving it from famine"@Ryholt1997[p.~306].
 
 Ryholt's assertion that there was a separate "Abydos Dynasty" is striking and novel. Certainly I cannot find any earlier suggestons of this nature. His arguement rests on three pillars.
@@ -109,9 +109,17 @@ Ryholt's assertion that there was a separate "Abydos Dynasty" is striking and no
 + He notes the fact that the Hyksos did not immediately move South after capturing Memphis and attack Abydos and Thebes. He argues that as a major Egyptian city, it is not likely that it would have stood by while the 13#th Dynasty was collapsing and the 16#th Dynasty was establishing itself in Thebes, and it would have established control of its area@Ryholt1997[p.~163]. He feels that its existence is also supported by the lack of conflict between the Hyksos and the 16#th Dynasty for 20 years, suggesting that the Abydos Dynasty acted as a buffer state@Ryholt1997[p.~164].
 + Finally, he argues that accepting the existence of an Abydos Dynasty could help explain a problem that has been known for a long time with the TKL. Essentially, there is a large group of kings appearing after the 16th Dynasty that cannot be explained by earlier modes of the SIP. He notes that even von Beckerath ignored them. He notes that in the TKL kings are listed chronologically, but contemorary dynasties are "recorded one at a time in order not to mix kings of different dynasties@Ryholt1997[p.~164]". So this group must have been contemporary or subsequent to the 16#th Dynasty, but there is no room for it to follow, based on what we know of the 17#th and 15#th dynasties, so it is probably contemporary with the 16#th "and accordingly it seems likely that they should be identified with the Abydos Dynasty@Ryholt1997[p.~164]".
 
-He also addresses the fact that in 1997 no pist 13#th Dynasty royal necropolis had been found in Abydos, arguing that it had been plundered by the Hyksos after the capture of Abydos@Ryholt1997[p.~165].
+He also addresses the fact that in 1997 no post 13#th Dynasty royal necropolis had been found in Abydos, arguing that it had been plundered by the Hyksos after the capture of Abydos@Ryholt1997[p.~165].
 
-*Post Ryholt scholarship:*
+*Post Ryholt scholarship:* The Eusebian interpretation of Manetho championed by Ryholt has become the dominant view of scholars. The ideas that the 16#th Dynasty is Canaanite or a vassal state have gone away.
+
+As can be seen from the above section, Ryholt's evidence for an "Abydos Dynasty" is not strong. The physical part is based on three kings who had monuments in Abydos, but not elsewhere. Even Ryholt seems to sense that his position does not seem to be strongly supported. Then in 2010 Marée published research that showed that the stela of Wepwawetemsaf was from the same workshop as one made for Rahotep, a Theban king@IlinTomich2014[p.~146]. This appeared to be quite devastating, as it undercut Ryholt's main physical evidence that the Abydos Dynasty was independent of the 16#th.
+
+However, from 2013-2015 Josef Wegner lead excavations in South Abydos that uncovered a royal necropolis from the time of the 16#th Dynasty@Wegner2015[p.~68]. As discussed in the Excursus Section, one of the 8 tombs discovered was that of Woseribre Seneb-Kay. Wegner notes the close correspondence between the decoration of this tomb and tomb panels in mid-16#th Dynasty tomb chapels at el-Kab and Hierakonpolis@Wegner2015[p.~71]. Wegner is comfortable placing Seneb-Kay in the early to middle part of the 16#th Dynasty@Wegner2015[p.~71]. He then considers the section of the TKL following the section devoted to the 16#th Dynasty. Although badly damaged, in this portion of the list, "enough is preserved to see clearly that the first two kings both employ the same structure to their prenomen: Woser-*X*-re"@Wegner2015[p.~72], which matches Seneb-Kay's prenomen(Woser-*ib*-re). Wegner believes that the textual evidence from the TKL and the archaeological evidence that his team has uncovered support the idea of a small group of kings who ruled from Abydos at the same time that the 16#th Dynasty ruled from Thebes@Wegner2015[p.~73]. Thus Ryholt's claim that there was an independent Abydos Dynasty now appears much stronger than when he first proposed it.
+
+*My conclusions concerning Topic II:* I think that it is now generally accepted that the 16#th Dynasty was a native Egyptian one that was based in Thebes, and that the pre-Ryholt position arguing that it was a vassal kingdom of either Asiatic or Egyptian origin was incorrect.
+
+My initial reaction to Ryholt's presentation of his "Abydos Dynasty" theory was that it did not seem to be particularly strong. There seemed to be a lot of storytelling and wishful thinking, particulary for his second and third arguments. Marée's discoveries seemed to severly damage his first argument (unique Abydos stelae). However, I find Wegner's findings to be very compelling. Not only do we have a good match for Seneb-Kay's name, but the dating of his tomb and its decoration position it in the early-middle part of the 16#th Dynasty, which is where Ryholt would place it. I think that this moves Ryholt's "Abydos Dynasty" on to quite solid ground. Further, Seneb-Kay's mummy, which very clearly shows that he was killed in battle, probably by infantry, while he was on horseback@Wegner2015[p.~74] lends support to Ryholt's suggestion that there was conflict (with the Hyksos ??) throughout the Abydos Dynasty, although it does not shed light on the end of the dynasty.
 
 === Topic III - The Transition from the 16#th to the 17#th Dynasty
 *Ryholt's position:* Ryholt argues that after conquering the Abydos Dynasty, the Hyksos continued South and attacked Thebes. However, this struggle went on for 50 years before finally they conquered it in 1582 BC@Ryholt1997[p.~189]. This was the end of the 16#th Dynasty.
@@ -125,6 +133,22 @@ He does address the problems presented by his assertion that the Hyksos only occ
 
 *Post Ryholt scholarship:*
 
+Ryholt's most contentious statements in this area concern his assertion that Thebes was captured by the Hyksos, which brought about the end of the 16#th Dynasty. Objections seem to fall into three categories: 1) there is little evidence that Thebes was sacked, 2) better evidence for military activity suggests Nubian rather than Hyksos incursions, and 3) the transition from the 16#th to the 17#th dynasties does not appear to be dramatic in any way, leading some to wonder if they really represent two dynasties at all. Let us consider these three positions.
+
+As noted above, Ryholt's contention that the Hyksos briefly captured and plundered Thebes does not have substantial support. In particular, objective evidence for it does not really exist. Ryholt suggests that they plundered (obliterated??) the royal cemetery, but there is no evidence for this. As Schneider points out: "However, a division of the sequence into two dynasties based upon Ryholt’s postulated Dyn. 15 Hyksos conquest of Thebes is just as diﬃcult to accept as Ryholt’s pro-posed scorched earth policy during the withdrawal of Apopis from the south."@Schneider2006[p.~183].
+
+Vivian Davies calls into question whether military action in the area was driven by the Hyksos at all. Based on her excavations at the tomb of Sobeknakht at el-Kab, she notes that "The new inscription in the tomb of Sobeknakht (still under study) suggests that the military threat at this period came most imminently from the south, from the kingdom of Kush and its allies"XXXYYYZZZDavies2010[p.~223].
+
+Ilin-Tomich also questions whether the Hyksos were the actual enemies of the 16#th Dynasty. He shows that there is evidence supporting invasions from the South@IlinTomich2014[pp.~164-166], and raises the interesting prospect that "the Theban state should have lacked legitimacy as compared to the northern kingdom, the direct successor to the glorious kingdom of Dynasty 12. This could explain why the Theban sources of Dynasty 16 kept silent about who the opponents of the Theban kingdom were"@IlinTomich2014[p.~166].
+
+Allen notes that there is no header between the 16#th and 17#th Dynasty entries, and thus argues against a sharp division between the 16#th and 17#th Dynasties@Allen2010a[p.~3].
+
+*My conclusions concerning Topic III:* I find it very difficult to support Ryholt's assertions in this area. The basic problem is a lack of evidence for the decades long set of incursions allegedly executed by the Hyksos. There is a very high degree of speculation in Ryholt's narrative. Similarly, we do not see evidence on the ground of a multi-year occupation of Thebes - significant enough to topple the ruling dynasty. Another problem is the question of how quicky the 17#th Dynasty managed to establish control. Ryholt's argument that there was internal strife in the North does not seem sufficient to account for the rapid withdrawl of the Hyksos from the south, particularly given the level of destruction for which Ryholt gives them credit.
+
+I am left with the conclusion that while there were conflicts in the Theban region during the 16#th Dynasty, there is little evidence to support Ryholt's rapid demise of the 16#th Dynasty thesis, and the transition from the 16#th to 17#th dynasties was probably a very normal one, although we are unlikely to understand its mechanics unless radically new materials become available to us.
+
+
+=== Conclusions
 
 
 
@@ -134,5 +158,16 @@ He does address the problems presented by his assertion that the Hyksos only occ
 #bibliography("MyLibrary.bib", style: "chicago-notes")
 //#bibliography("MyLibrary.bib", style: "chicago-author-date")
 // Appendices
-//#pagebreak()
+#pagebreak()
 //#set par(first-line-indent: 0.5in)
+= Appendix 1 - Photos from Abydos Dynasty Necropolis
+
+#figure(
+  image("Seneb-Kay-Map.png", width: 60%),
+  caption: [Ground plan of 16#th/Abydos Dynasty necropolis@Wegner2015[p.~69].],
+) <fig-label>
+
+#figure(
+  image("Seneb-Kay-Name.png", width: 40%),
+  caption: [Cartouche of Woser-ib-re Seneb-Kay@Wegner2015[p.~75].],
+) <fig-label>
